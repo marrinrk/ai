@@ -1,2 +1,2 @@
-# ai
+# AI/ML
 AI/ML Projects
